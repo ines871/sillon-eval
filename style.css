@@ -1,0 +1,119 @@
+.body {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.carte1 {
+    width: 1280px;
+    height: 69px;
+    top: 11px;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+.carte {
+    width: 1280px;
+    height: 812px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0%;
+    border: 2px solid black;
+
+}
+
+.carte2 {
+    width: 1030px;
+    height: 414px;
+    top: 119px;
+    left: 80px;
+    background-color: rgb(241, 237, 237);
+    display: flex;
+
+}
+
+.carte2.0 {
+    width: 409px;
+    height: 375px;
+    top: 143px;
+    left: 701px;
+}
+
+.h3 {
+    width: 116px;
+    height: 16px;
+    top: 143px;
+    left: 704px;
+    font-weight: 700px;
+    font-style: Bold;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+
+}
+
+.h1 {
+    width: 385px;
+    height: 70px;
+    top: 168px;
+    left: 701px;
+    font-weight: 700px;
+    font-style: Bold;
+    font-size: 58px;
+
+
+}
+
+.h2 {
+    width: 131px;
+    height: 31px;
+    top: 249px;
+    left: 704px;
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 26px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.boutton1 {
+    width: 165px;
+    height: 48px;
+    top: 470px;
+    left: 704px;
+
+}
+.carte3 {
+    width: 1120px;
+    height: 191px;
+    top: 573px;
+    left: 80px;
+    background-color: rgb(209, 209, 223);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+
+}
+
+.carte3.0 {
+    width: 1280px;
+    height: 812px;
+}
+
+.carte3.1 {
+    width: 526px;
+    height: 108px;
+    top: 656px;
+    left: 674px;
+}

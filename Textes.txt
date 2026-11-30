@@ -1,0 +1,37 @@
+Sillon.
+Disquaire indépendant à Paris
+
+VINYLE 33 TOURS
+Après la pluie
+Alma Sorel
+
+Quatre morceaux de jazz enregistrés à Paris. Un piano, une contrebasse et le bruit de la pluie sur les vitres du studio.
+
+24,00 €
+Voir les titres
+
+Les titres
+
+FACE A
+Fenêtre ouverte     04:12
+Le long du canal    03:48
+
+FACE B
+Après la pluie      05:06
+Dernier métro       04:24
+
+––––– Repères de mise en page –––––
+Ces indications servent à l’intégration. La page à reproduire s’arrête au dernier titre du disque.
+
+Écran de référence      1 280 × 812 px
+Largeur du contenu      1 120 px, centré
+Photo affichée          552 × 414 px
+Police fournie          Inter (assets/inter.woff2)
+Titre de l’album        58 px, gras
+Texte de présentation   18 px
+
+Fond de page             #FBF9F4
+Texte principal          #202421
+Bleu                     #24489C
+Texte des durées         #61645E
+Filets fins              #D6D5CD
